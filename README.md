@@ -49,3 +49,9 @@ pyinstaller --onefile --windowed --name SinavHazirlik main.py
 | `srs_engine.py` | SM-2 aralıklı tekrar algoritması |
 | `seed_data.py` | İlk açılış örnek verileri |
 | `importers.py` | CSV/JSON içe/dışa aktarma |
+
+## Lisans ve not
+
+[MIT](LICENSE) lisansı ile dağıtılır.
+
+Bu bağımsız bir çalışma uygulamasıdır; ETS, ÖSYM veya YÖK ile bir bağlantısı yoktur ve onlar tarafından onaylanmamıştır. TOEFL, ETS'nin tescilli markasıdır; YDS ve YÖKDİL ÖSYM tarafından düzenlenen sınavlardır. Uygulamadaki örnek kelime, soru ve okuma parçaları bu proje için özgün olarak hazırlanmıştır ve gerçek sınav sorularını içermez.
